@@ -1,0 +1,27 @@
+----- NETWORK CHECK Fri Dec 12 04:54:12 PM GMT 2025 -----
+Local IP:
+    inet 127.0.0.1/8 scope host lo
+    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+    inet 100.115.92.200/28 brd 100.115.92.207 scope global eth0
+Default gateway:
+default via 100.115.92.193 dev eth0 
+Ping test:
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=115 time=21.5 ms
+
+--- 8.8.8.8 ping statistics ---
+2 packets transmitted, 1 received, 50% packet loss, time 1002ms
+rtt min/avg/max/mdev = 21.519/21.519/21.519/0.000 ms
+DNS test:
+Address:	100.115.92.193#53
+Address: 142.250.117.100
+Address: 142.250.117.139
+Address: 142.250.117.113
+Address: 142.250.117.102
+Address: 142.250.117.138
+Address: 142.250.117.101
+Address: 2a00:1450:4009:c04::65
+Address: 2a00:1450:4009:c04::8a
+Address: 2a00:1450:4009:c04::64
+Address: 2a00:1450:4009:c04::8b
+----------------------------------
